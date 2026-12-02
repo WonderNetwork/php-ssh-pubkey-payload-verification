@@ -11,7 +11,7 @@
         "wondernetwork/ssh-pubkey-payload-verification": "*@dev",
         "symfony/console": "^6",
         "symfony/cache": "^6",
-        "symfony/http-client": "^6",
+        "symfony/http-client": "^8",
         "nyholm/psr7": "^1.8"
     },
     "config": {
